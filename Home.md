@@ -1,1 +1,1 @@
-Welcome to the Google-Sites-API wiki!
+Welcome to the Cloud-Site-API wiki!
